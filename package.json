@@ -1,0 +1,15 @@
+{
+  "description": "LongTail Scout — an evidence-grounded AI agent that researches and monitors long-tail Solana tokens with CoinGecko data.",
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "name": "longtail-scout",
+  "scripts": {
+    "demo": "node src/cli.mjs --fixture bonk",
+    "start": "node src/cli.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
